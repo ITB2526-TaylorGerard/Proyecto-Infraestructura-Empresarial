@@ -1,5 +1,7 @@
 # Redes y servicios
 
+![Topología de las seis máquinas del laboratorio](../imagenes/arquitectura.svg)
+
 Los clientes de la intranet consultan el DNS interno del router. Al abrir el sitio por HTTP, NGINX devuelve una redirección 301 a HTTPS. Los clientes confían en la autoridad certificadora interna y validan el nombre del servidor. La conexión admite TLS 1.2 y 1.3.
 
 ## Direccionamiento ilustrativo

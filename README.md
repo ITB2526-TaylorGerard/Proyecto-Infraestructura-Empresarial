@@ -4,28 +4,7 @@
 
 En este laboratorio de dos personas desplegamos una aplicación de gestión para que el personal de una empresa pudiera consultar y actualizar registros desde Windows y Linux sin acceder directamente a MySQL. Para ello, separamos la intranet, los servicios y la base de datos. El servidor web es la única máquina con una interfaz en la DMZ y otra en la red privada de datos.
 
-```mermaid
-flowchart TB
-    E[Red exterior] --- R[Router · NAT · Firewall · DNS · DHCP]
-    subgraph Intranet
-    W[Windows]
-    L[Linux]
-    end
-    W --- R
-    L --- R
-    subgraph DMZ
-    A[NGINX · PHP-FPM · Monitor]
-    F[FTP]
-    end
-    R --- A
-    R --- F
-    subgraph Backend
-    B[(MySQL 8)]
-    end
-    A -->|TCP 3306| B
-    classDef data fill:#113852,color:#fff,stroke:#39bdb0
-    class A,B data
-```
+![El router conecta intranet y DMZ. Solo el servidor web se conecta a MySQL.](imagenes/arquitectura.svg)
 
 ## Mi participación
 

@@ -1,5 +1,7 @@
 # Aplicación y auditoría
 
+![El navegador consulta la aplicación por HTTPS y PHP verifica el rol antes de acceder a MySQL](../imagenes/consulta.svg)
+
 ## Consulta y edición
 
 Tras iniciar sesión, el usuario puede navegar por el listado paginado. El rol de lectura permite consultar registros. El administrador también puede crear, modificar y eliminar entradas, revisar la auditoría y acceder a la vista técnica de monitorización.

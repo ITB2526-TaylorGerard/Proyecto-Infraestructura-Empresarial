@@ -1,5 +1,7 @@
 # De la caída al cierre de una incidencia
 
+![Ejemplo de aviso de caída a los 10 segundos y recuperación a los 25 segundos](../imagenes/incidencias.svg)
+
 Un temporizador de systemd ejecuta el monitor en la máquina web aunque nadie tenga abierto el panel. Comprueba DNS, HTTPS, MySQL y FTP, además de la conectividad de Windows y Linux. Una respuesta de red de un cliente solo demuestra conectividad.
 
 ## Ejemplo didáctico de una caída de FTP
