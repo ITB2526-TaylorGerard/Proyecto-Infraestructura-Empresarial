@@ -1,0 +1,10 @@
+.env*
+*.key
+*.pem
+*.crt
+*.p12
+*.sql
+*.log
+*.pcap*
+*.bak
+*.zip

@@ -1,0 +1,11 @@
+[Unit]
+Description=Comprobación de servicios del laboratorio
+
+[Timer]
+OnBootSec=30s
+OnUnitActiveSec=5s
+AccuracySec=1s
+Unit=monitor.service
+
+[Install]
+WantedBy=timers.target
